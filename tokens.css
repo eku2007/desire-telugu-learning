@@ -1,0 +1,81 @@
+/* DESIRE — Dark Gaming Aesthetic Design Tokens */
+
+:root {
+  /* Core Backgrounds */
+  --bg-void: #06040d;
+  --bg-deep: #0b0716;
+  --bg-surface: #130d24;
+  --bg-surface-elevated: #1b1233;
+  --bg-surface-hover: #241843;
+  --bg-glass: rgba(19, 13, 36, 0.78);
+  --bg-glass-strong: rgba(15, 10, 29, 0.92);
+
+  /* Neon Purple Accents */
+  --purple-50: #faf5ff;
+  --purple-200: #e9d5ff;
+  --purple-300: #d8b4fe;
+  --purple-400: #c084fc;
+  --purple-500: #a855f7;
+  --purple-600: #9333ea;
+  --purple-700: #7e22ce;
+  --purple-900: #3b0764;
+
+  /* Secondary Game Accents */
+  --pink-neon: #ec4899;
+  --cyan-neon: #22d3ee;
+  --gold-xp: #fbbf24;
+  --gold-deep: #d97706;
+  --green-win: #10b981;
+  --green-soft: rgba(16, 185, 129, 0.16);
+  --red-danger: #f43f5e;
+  --red-soft: rgba(244, 63, 94, 0.16);
+  --orange-streak: #fb923c;
+
+  /* Borders */
+  --border-subtle: rgba(168, 85, 247, 0.18);
+  --border-bright: rgba(192, 132, 252, 0.42);
+  --border-glow: rgba(168, 85, 247, 0.72);
+
+  /* Text */
+  --text-primary: #f8f5ff;
+  --text-secondary: #c4b5fd;
+  --text-muted: #8b7fb0;
+  --text-dim: #625683;
+
+  /* Gradients */
+  --grad-primary: linear-gradient(135deg, #9333ea 0%, #c084fc 50%, #ec4899 100%);
+  --grad-button: linear-gradient(135deg, #7e22ce 0%, #9333ea 55%, #b63ff0 100%);
+  --grad-card: linear-gradient(180deg, rgba(36, 24, 67, 0.75) 0%, rgba(16, 10, 31, 0.92) 100%);
+  --grad-gold: linear-gradient(135deg, #f59e0b 0%, #fde047 100%);
+  --grad-green: linear-gradient(135deg, #059669 0%, #34d399 100%);
+  --grad-cyan: linear-gradient(135deg, #0891b2 0%, #22d3ee 100%);
+  --grad-boss: linear-gradient(135deg, #7f1d1d 0%, #be123c 50%, #9333ea 100%);
+
+  /* Shadows & Glows */
+  --shadow-card: 0 10px 30px rgba(0, 0, 0, 0.45), inset 0 1px 0 rgba(255, 255, 255, 0.05);
+  --glow-purple: 0 0 24px rgba(168, 85, 247, 0.35);
+  --glow-purple-strong: 0 0 36px rgba(168, 85, 247, 0.55);
+  --glow-green: 0 0 24px rgba(16, 185, 129, 0.35);
+  --glow-red: 0 0 24px rgba(244, 63, 94, 0.35);
+  --glow-gold: 0 0 24px rgba(251, 191, 36, 0.35);
+
+  /* Typography */
+  --font-display: 'Outfit', system-ui, -apple-system, sans-serif;
+  --font-body: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+  --font-telugu: 'Noto Sans Telugu', 'Nirmala UI', 'Gautami', sans-serif;
+
+  /* Spacing & Layout */
+  --radius-sm: 10px;
+  --radius-md: 16px;
+  --radius-lg: 22px;
+  --radius-xl: 28px;
+  --radius-pill: 999px;
+  --sidebar-width: 248px;
+  --bottom-nav-height: 70px;
+  --top-bar-height: 64px;
+
+  /* Transitions */
+  --ease-spring: cubic-bezier(0.22, 1, 0.36, 1);
+  --transition-fast: 160ms var(--ease-spring);
+  --transition-base: 260ms var(--ease-spring);
+}

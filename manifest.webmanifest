@@ -1,0 +1,39 @@
+{
+  "id": "/",
+  "name": "DESIRE — Gamified Telugu Learning",
+  "short_name": "DESIRE",
+  "description": "Learn spoken Telugu from zero to hero through 7 RPG worlds, quests, and interactive games.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#07050f",
+  "theme_color": "#9333ea",
+  "orientation": "portrait-primary",
+  "categories": ["education", "games"],
+  "icons": [
+    {
+      "src": "/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    },
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
